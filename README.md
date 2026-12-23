@@ -1,6 +1,6 @@
 ### Hi, I'm Bao
 
-Staff Software Engineer at Intuit, working on QuickBooks Capital's lending platform: real-time credit decisioning, workflow orchestration (Camunda), and conversational lending through ChatGPT/MCP. Outside work I build small apps for my family and ship the ones that turn out useful.
+I build small apps for my family and ship the ones that turn out useful.
 
 ---
 
@@ -24,4 +24,4 @@ Helps Vietnamese-speaking parents and grandparents talk with people in English a
 
 ### Tech I work with
 
-Java · Python · Swift · Spring Boot · Camunda (BPMN/DMN) · Kafka · PostgreSQL/Aurora · Redis · AWS · Kubernetes · MCP / LLM integrations
+Swift · SwiftUI · Java · Python · Kafka · PostgreSQL · Redis · AWS · Kubernetes · MCP / LLM integrations
