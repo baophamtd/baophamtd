@@ -8,7 +8,7 @@ Staff Software Engineer at Intuit, working on QuickBooks Capital's lending platf
 
 <a href="https://apps.apple.com/app/id6847018644"><img src="dich-noi-icon.png" alt="Dịch Nói app icon" width="96" align="left" /></a>
 
-**Free on the App Store:** [apps.apple.com/app/id6847018644](https://apps.apple.com/app/id6847018644)
+**Free on the App Store:** [apps.apple.com/app/id6847018644](https://apps.apple.com/app/id6847018644) · [Website](https://baophamtd.github.io/dichnoi/)
 
 Helps Vietnamese-speaking parents and grandparents talk with people in English at the doctor, the pharmacy, the bank or the store.
 
@@ -25,7 +25,3 @@ Helps Vietnamese-speaking parents and grandparents talk with people in English a
 ### Tech I work with
 
 Java · Python · Swift · Spring Boot · Camunda (BPMN/DMN) · Kafka · PostgreSQL/Aurora · Redis · AWS · Kubernetes · MCP / LLM integrations
-
-### Find me
-
-[LinkedIn](https://www.linkedin.com/in/baophamtd)
